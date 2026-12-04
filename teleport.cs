@@ -22,7 +22,7 @@ public class teleport : MonoBehaviour
         }
         if (other.CompareTag("Portal_A"))
         {
-            transform.position = portal_A.position;
+          //  transform.position = portal_A.position;
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
         }
     }
